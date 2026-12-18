@@ -100,7 +100,7 @@ Los requerimientos completos de automatización están en
 
 | Concepto | Estimación | Archivo |
 |---|---|---|
-| Estructura, 8 módulos (impresión 3D, acrílico, otros) | US$ 404,34 · ₡ 251 518 | [`MATERIALES Y COSTOS DE ESTRUCTURA`](AUTOMATIZACIÓN/ESTRUCTURA/MATERIALES%20Y%20COSTOS%20DE%20ESTRUCTURA%20(impresión%203D).xlsx) |
+| Estructura, 8 módulos (impresión 3D, acrílico, otros) | US$ 404,34 · ₡ 251 518 | [`MATERIALES Y COSTOS DE ESTRUCTURA`](AUTOMATIZACIÓN/ESTRUCTURA/MATERIALES%20Y%20COSTOS%20DE%20ESTRUCTURA%20%28impresión%203D%29.xlsx) |
 | Estructura, 3 módulos | US$ 199,03 · ₡ 123 807 | ídem |
 | Electrónica, total nuevo | US$ 715,68 · ₡ 458 158 | [`LISTA DE COMPONENTES Y COSTOS`](AUTOMATIZACIÓN/ELECTRÓNICA/LISTA%20DE%20COMPONENTES%20Y%20COSTOS.xlsx) |
 | Electrónica, descontando lo ya disponible | US$ 284,71 · ₡ 182 262 | ídem |
