@@ -1,0 +1,20 @@
+sudo apt-get update
+
+sudo apt-get upgrade
+
+sudo apt-get install python3-dev python3-pip
+
+sudo python3 -m pip install --upgrade pip setuptools wheel
+
+pip3 install adafruit-circuitpython-dht
+
+sudo apt-get install libgpiod2
+
+nano ~/DHT.py
+
+***INTRODUCIR CÓDIGO DE PYTHON***
+
+***APRETAR: CTRL + X > Y > ENTER.
+
+python3 ~/DHT.py
+
